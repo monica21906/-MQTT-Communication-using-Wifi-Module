@@ -133,6 +133,7 @@ void loop()
 # Observation
 <img width="447" height="623" alt="image" src="https://github.com/user-attachments/assets/23613975-179f-4d52-bf46-93763d745d96" />
 
+<img width="588" height="675" alt="image" src="https://github.com/user-attachments/assets/a5556a1b-0699-48e6-88ed-7719e0cdd589" />
 
 # Result
 
